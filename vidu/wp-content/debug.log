@@ -1,0 +1,836 @@
+[10-Oct-2025 01:57:40 UTC] === AI RAW RESPONSE START ===
+[10-Oct-2025 01:57:40 UTC] Array
+(
+    [error] => Array
+        (
+            [message] => Incorrect API key provided: org-nG76****************zqfW. You can find your API key at https://platform.openai.com/account/api-keys.
+            [type] => invalid_request_error
+            [param] => 
+            [code] => invalid_api_key
+        )
+
+)
+
+[10-Oct-2025 01:57:40 UTC] === AI RAW RESPONSE END ===
+[10-Oct-2025 01:57:40 UTC] AI Response raw: 
+[10-Oct-2025 02:02:11 UTC] === AI RAW RESPONSE START ===
+[10-Oct-2025 02:02:11 UTC] Array
+(
+    [id] => chatcmpl-COwkJi4yxSHIz7irlNTpxrMqj8iz8
+    [object] => chat.completion
+    [created] => 1760061727
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+  "strengths": [
+    "Hiệu suất mạnh mẽ với chip A16 Bionic",
+    "Camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu tốt hơn",
+    "Thiết kế sang trọng và chất liệu cao cấp",
+    "Màn hình Super Retina XDR với độ sáng cao và màu sắc sống động",
+    "Hỗ trợ 5G cho tốc độ kết nối nhanh hơn"
+  ],
+  "weaknesses": [
+    "Giá thành cao so với các đối thủ cùng phân khúc",
+    "Không có cổng tai nghe 3.5mm",
+    "Thời lượng pin có thể chưa đáp ứng nhu cầu sử dụng nặng",
+    "Thiếu tính năng sạc nhanh hơn so với một số đối thủ",
+    "Không hỗ trợ thẻ nhớ mở rộng"
+  ]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 86
+            [completion_tokens] => 179
+            [total_tokens] => 265
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_51db84afab
+)
+
+[10-Oct-2025 02:02:11 UTC] === AI RAW RESPONSE END ===
+[10-Oct-2025 02:02:11 UTC] AI Response raw: {
+  "strengths": [
+    "Hiệu suất mạnh mẽ với chip A16 Bionic",
+    "Camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu tốt hơn",
+    "Thiết kế sang trọng và chất liệu cao cấp",
+    "Màn hình Super Retina XDR với độ sáng cao và màu sắc sống động",
+    "Hỗ trợ 5G cho tốc độ kết nối nhanh hơn"
+  ],
+  "weaknesses": [
+    "Giá thành cao so với các đối thủ cùng phân khúc",
+    "Không có cổng tai nghe 3.5mm",
+    "Thời lượng pin có thể chưa đáp ứng nhu cầu sử dụng nặng",
+    "Thiếu tính năng sạc nhanh hơn so với một số đối thủ",
+    "Không hỗ trợ thẻ nhớ mở rộng"
+  ]
+}
+[10-Oct-2025 02:09:02 UTC] Automatic updates starting...
+[10-Oct-2025 02:09:04 UTC]   Automatic plugin updates starting...
+[10-Oct-2025 02:09:04 UTC]   Automatic plugin updates complete.
+[10-Oct-2025 02:09:04 UTC]   Automatic theme updates starting...
+[10-Oct-2025 02:09:04 UTC]   Automatic theme updates complete.
+[10-Oct-2025 02:09:04 UTC] Automatic updates complete.
+[10-Oct-2025 02:18:12 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\src\Internal\DependencyManagement\RuntimeContainer.php on line 101
+[10-Oct-2025 02:18:17 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\ai-device-analyzer\ai-device-analyzer.php on line 17
+[10-Oct-2025 02:18:47 UTC] === AI RAW RESPONSE START ===
+[10-Oct-2025 02:18:47 UTC] Array
+(
+    [id] => chatcmpl-COx0LXBuPuHrKbuvTaJfBzrvxgnYM
+    [object] => chat.completion
+    [created] => 1760062721
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Màn hình AMOLED 6.8 inch với độ phân giải cao", "Camera chính 200MP cho chất lượng ảnh xuất sắc", "Hiệu năng mạnh mẽ với chip Snapdragon 8 Gen 2", "Pin dung lượng lớn 5000mAh hỗ trợ sạc nhanh", "Hỗ trợ bút S Pen tích hợp"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn có thể không thoải mái cho một số người dùng", "Thời gian cập nhật phần mềm có thể không dài như một số đối thủ", "Thiết kế có thể không khác biệt nhiều so với thế hệ trước", "Khả năng kháng nước và bụi chỉ đạt tiêu chuẩn IP68"],
+    "suitable_for": ["Chụp ảnh chuyên nghiệp", "Sử dụng cho công việc văn phòng", "Chơi game đồ họa cao", "Xem phim và giải trí đa phương tiện"],
+    "not_suitable_for": ["Người dùng cần một thiết bị nhỏ gọn", "Người dùng có ngân sách hạn chế", "Người dùng không cần tính năng cao cấp", "Người dùng chỉ cần một điện thoại cơ bản"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 137
+            [completion_tokens] => 256
+            [total_tokens] => 393
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[10-Oct-2025 02:18:47 UTC] === AI RAW RESPONSE END ===
+[10-Oct-2025 02:18:47 UTC] AI Response raw: {
+    "strengths": ["Màn hình AMOLED 6.8 inch với độ phân giải cao", "Camera chính 200MP cho chất lượng ảnh xuất sắc", "Hiệu năng mạnh mẽ với chip Snapdragon 8 Gen 2", "Pin dung lượng lớn 5000mAh hỗ trợ sạc nhanh", "Hỗ trợ bút S Pen tích hợp"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn có thể không thoải mái cho một số người dùng", "Thời gian cập nhật phần mềm có thể không dài như một số đối thủ", "Thiết kế có thể không khác biệt nhiều so với thế hệ trước", "Khả năng kháng nước và bụi chỉ đạt tiêu chuẩn IP68"],
+    "suitable_for": ["Chụp ảnh chuyên nghiệp", "Sử dụng cho công việc văn phòng", "Chơi game đồ họa cao", "Xem phim và giải trí đa phương tiện"],
+    "not_suitable_for": ["Người dùng cần một thiết bị nhỏ gọn", "Người dùng có ngân sách hạn chế", "Người dùng không cần tính năng cao cấp", "Người dùng chỉ cần một điện thoại cơ bản"]
+}
+[10-Oct-2025 02:20:12 UTC] === AI RAW RESPONSE START ===
+[10-Oct-2025 02:20:12 UTC] Array
+(
+    [id] => chatcmpl-COx1iXbmFu3YeTwt88xWGZsyd6LGU
+    [object] => chat.completion
+    [created] => 1760062806
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Màn hình AMOLED 120Hz sắc nét", "Camera chính 200MP chụp ảnh chất lượng cao", "Hiệu năng mạnh mẽ với chip Exynos/Snapdragon mới nhất", "Thời lượng pin ấn tượng", "Hỗ trợ S Pen tiện lợi cho ghi chú và vẽ"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn có thể không phù hợp với một số người dùng", "Thiết kế có thể không có nhiều sự đổi mới", "Khả năng chống nước không phải là tốt nhất trong phân khúc", "Tính năng phần mềm có thể phức tạp cho người mới"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh chuyên nghiệp", "Người dùng cần hiệu năng cao cho công việc", "Người dùng thường xuyên ghi chú và vẽ", "Người dùng yêu thích giải trí với màn hình lớn"],
+    "not_suitable_for": ["Người dùng tìm kiếm một thiết bị giá rẻ", "Người dùng cần một thiết bị nhỏ gọn", "Người dùng không cần nhiều tính năng phức tạp", "Người dùng chỉ cần một điện thoại cơ bản"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 137
+            [completion_tokens] => 261
+            [total_tokens] => 398
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[10-Oct-2025 02:20:12 UTC] === AI RAW RESPONSE END ===
+[10-Oct-2025 02:20:12 UTC] AI Response raw: {
+    "strengths": ["Màn hình AMOLED 120Hz sắc nét", "Camera chính 200MP chụp ảnh chất lượng cao", "Hiệu năng mạnh mẽ với chip Exynos/Snapdragon mới nhất", "Thời lượng pin ấn tượng", "Hỗ trợ S Pen tiện lợi cho ghi chú và vẽ"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn có thể không phù hợp với một số người dùng", "Thiết kế có thể không có nhiều sự đổi mới", "Khả năng chống nước không phải là tốt nhất trong phân khúc", "Tính năng phần mềm có thể phức tạp cho người mới"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh chuyên nghiệp", "Người dùng cần hiệu năng cao cho công việc", "Người dùng thường xuyên ghi chú và vẽ", "Người dùng yêu thích giải trí với màn hình lớn"],
+    "not_suitable_for": ["Người dùng tìm kiếm một thiết bị giá rẻ", "Người dùng cần một thiết bị nhỏ gọn", "Người dùng không cần nhiều tính năng phức tạp", "Người dùng chỉ cần một điện thoại cơ bản"]
+}
+[12-Oct-2025 03:23:39 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\product-variations-swatches-for-woocommerce\includes\admin\global-attributes.php on line 2
+[12-Oct-2025 03:23:46 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>woocommerce</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[12-Oct-2025 03:26:34 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\src\Blocks\BlockTypes\AbstractBlock.php on line 66
+[12-Oct-2025 03:27:06 UTC] Automatic updates starting...
+[12-Oct-2025 03:27:06 UTC]   Automatic plugin updates starting...
+[12-Oct-2025 03:27:06 UTC]   Automatic plugin updates complete.
+[12-Oct-2025 03:27:06 UTC]   Automatic theme updates starting...
+[12-Oct-2025 03:27:07 UTC]   Automatic theme updates complete.
+[12-Oct-2025 03:27:07 UTC] Automatic updates complete.
+[12-Oct-2025 11:19:00 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\product-variations-swatches-for-woocommerce\includes\admin\settings.php on line 2
+[12-Oct-2025 11:19:03 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>woocommerce</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[12-Oct-2025 11:24:38 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\vendor\jetpack-autoloader\class-php-autoloader.php on line 103
+[12-Oct-2025 11:24:41 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>woocommerce</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[12-Oct-2025 11:34:23 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\woocommerce.php on line 47
+[12-Oct-2025 12:20:45 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\packages\action-scheduler\classes\ActionScheduler_QueueCleaner.php on line 45
+[12-Oct-2025 12:20:48 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>woocommerce</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[12-Oct-2025 12:20:49 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\ai-device-analyzer\ai-device-analyzer.php on line 17
+[12-Oct-2025 13:23:37 UTC] === AI RAW RESPONSE START ===
+[12-Oct-2025 13:23:37 UTC] Array
+(
+    [id] => chatcmpl-CPqKqLgUXmjY3s1hkQ0NVaCq80SaS
+    [object] => chat.completion
+    [created] => 1760275412
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Thiết kế cao cấp với vật liệu chất lượng", "Hiệu suất mạnh mẽ với chip A17", "Camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu", "Hỗ trợ 5G nhanh chóng", "Thời lượng pin tốt"],
+    "weaknesses": ["Giá thành cao", "Không có cổng tai nghe 3.5mm", "Không hỗ trợ thẻ nhớ mở rộng", "Thiếu tính năng sạc nhanh hơn so với một số đối thủ", "Khó khăn trong việc sửa chữa"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh", "Người dùng cần hiệu suất cao cho công việc", "Người dùng thường xuyên sử dụng ứng dụng đa phương tiện", "Người dùng muốn trải nghiệm hệ sinh thái Apple"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần thiết bị dễ sửa chữa", "Người dùng muốn sử dụng thẻ nhớ mở rộng", "Người dùng không thích hệ sinh thái Apple"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 137
+            [completion_tokens] => 233
+            [total_tokens] => 370
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[12-Oct-2025 13:23:37 UTC] === AI RAW RESPONSE END ===
+[12-Oct-2025 13:23:37 UTC] AI Response raw: {
+    "strengths": ["Thiết kế cao cấp với vật liệu chất lượng", "Hiệu suất mạnh mẽ với chip A17", "Camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu", "Hỗ trợ 5G nhanh chóng", "Thời lượng pin tốt"],
+    "weaknesses": ["Giá thành cao", "Không có cổng tai nghe 3.5mm", "Không hỗ trợ thẻ nhớ mở rộng", "Thiếu tính năng sạc nhanh hơn so với một số đối thủ", "Khó khăn trong việc sửa chữa"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh", "Người dùng cần hiệu suất cao cho công việc", "Người dùng thường xuyên sử dụng ứng dụng đa phương tiện", "Người dùng muốn trải nghiệm hệ sinh thái Apple"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần thiết bị dễ sửa chữa", "Người dùng muốn sử dụng thẻ nhớ mở rộng", "Người dùng không thích hệ sinh thái Apple"]
+}
+[12-Oct-2025 13:25:11 UTC] === AI RAW RESPONSE START ===
+[12-Oct-2025 13:25:11 UTC] Array
+(
+    [id] => chatcmpl-CPqMMiQZzX39R29mpCTzv2ThjXcLx
+    [object] => chat.completion
+    [created] => 1760275506
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Màn hình 16 inch với tần số quét cao", "Hiệu năng mạnh mẽ với CPU và GPU chơi game", "Thiết kế bền bỉ, chịu được va đập", "Hệ thống tản nhiệt hiệu quả", "Bàn phím có đèn nền và cảm giác gõ tốt"],
+    "weaknesses": ["Khối lượng nặng, không dễ mang theo", "Thời lượng pin trung bình", "Thiết kế không quá sang trọng", "Khả năng nâng cấp hạn chế", "Âm thanh không quá xuất sắc"],
+    "suitable_for": ["Chơi game", "Làm việc đồ họa", "Xử lý video", "Học tập và nghiên cứu"],
+    "not_suitable_for": ["Sử dụng văn phòng nhẹ", "Di chuyển thường xuyên", "Thiết kế thời trang", "Chạy các ứng dụng yêu cầu hiệu suất cực cao"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 148
+            [completion_tokens] => 204
+            [total_tokens] => 352
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[12-Oct-2025 13:25:11 UTC] === AI RAW RESPONSE END ===
+[12-Oct-2025 13:25:11 UTC] AI Response raw: {
+    "strengths": ["Màn hình 16 inch với tần số quét cao", "Hiệu năng mạnh mẽ với CPU và GPU chơi game", "Thiết kế bền bỉ, chịu được va đập", "Hệ thống tản nhiệt hiệu quả", "Bàn phím có đèn nền và cảm giác gõ tốt"],
+    "weaknesses": ["Khối lượng nặng, không dễ mang theo", "Thời lượng pin trung bình", "Thiết kế không quá sang trọng", "Khả năng nâng cấp hạn chế", "Âm thanh không quá xuất sắc"],
+    "suitable_for": ["Chơi game", "Làm việc đồ họa", "Xử lý video", "Học tập và nghiên cứu"],
+    "not_suitable_for": ["Sử dụng văn phòng nhẹ", "Di chuyển thường xuyên", "Thiết kế thời trang", "Chạy các ứng dụng yêu cầu hiệu suất cực cao"]
+}
+[12-Oct-2025 23:59:20 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\wp-user-avatar\src\Membership\PaymentMethods\AbstractPaymentMethod.php on line 488
+[12-Oct-2025 23:59:55 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-admin\includes\deprecated.php on line 332
+[12-Oct-2025 23:59:59 UTC] Automatic updates starting...
+[13-Oct-2025 00:00:02 UTC]   Automatic plugin updates starting...
+[13-Oct-2025 00:00:02 UTC]   Automatic plugin updates complete.
+[13-Oct-2025 00:00:03 UTC]   Automatic theme updates starting...
+[13-Oct-2025 00:00:03 UTC]   Automatic theme updates complete.
+[13-Oct-2025 00:00:03 UTC] Automatic updates complete.
+[13-Oct-2025 00:08:16 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\includes\wc-template-functions.php on line 93
+[13-Oct-2025 00:08:18 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\ai-device-analyzer\ai-device-analyzer.php on line 17
+[13-Oct-2025 01:02:46 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\wp-user-avatar\src\Widgets\UserPanel.php on line 9
+[13-Oct-2025 01:02:48 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\ai-device-analyzer\ai-device-analyzer.php on line 17
+[13-Oct-2025 02:07:11 UTC] Automatic updates starting...
+[13-Oct-2025 02:07:13 UTC]   Automatic plugin updates starting...
+[13-Oct-2025 02:07:13 UTC]   Automatic plugin updates complete.
+[13-Oct-2025 02:07:14 UTC]   Automatic theme updates starting...
+[13-Oct-2025 02:07:14 UTC]   Automatic theme updates complete.
+[13-Oct-2025 02:07:14 UTC] Automatic updates complete.
+[13-Oct-2025 02:46:42 UTC] === AI RAW RESPONSE START ===
+[13-Oct-2025 02:46:42 UTC] Array
+(
+    [id] => chatcmpl-CQ2s11kkajoqGPHDd6cIqX5lJ3kAT
+    [object] => chat.completion
+    [created] => 1760323597
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Hiệu suất mạnh mẽ với chip A16 Bionic", "Màn hình Super Retina XDR với độ sáng cao", "Hệ thống camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu", "Thiết kế sang trọng và chất liệu cao cấp", "Tính năng bảo mật Face ID tiên tiến"],
+    "weaknesses": ["Giá thành cao", "Không hỗ trợ cổng USB-C", "Thời lượng pin không cải thiện đáng kể so với phiên bản trước", "Không có tùy chọn thẻ nhớ mở rộng", "Thiếu tính năng sạc nhanh hơn"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh", "Người dùng cần hiệu suất cao cho công việc", "Người dùng muốn trải nghiệm hệ sinh thái Apple", "Người dùng thường xuyên sử dụng ứng dụng đa phương tiện"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần thiết bị chơi game chuyên nghiệp", "Người dùng muốn tùy chỉnh hệ điều hành", "Người dùng cần lưu trữ lớn với thẻ nhớ"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 137
+            [completion_tokens] => 247
+            [total_tokens] => 384
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[13-Oct-2025 02:46:42 UTC] === AI RAW RESPONSE END ===
+[13-Oct-2025 02:46:42 UTC] AI Response raw: {
+    "strengths": ["Hiệu suất mạnh mẽ với chip A16 Bionic", "Màn hình Super Retina XDR với độ sáng cao", "Hệ thống camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu", "Thiết kế sang trọng và chất liệu cao cấp", "Tính năng bảo mật Face ID tiên tiến"],
+    "weaknesses": ["Giá thành cao", "Không hỗ trợ cổng USB-C", "Thời lượng pin không cải thiện đáng kể so với phiên bản trước", "Không có tùy chọn thẻ nhớ mở rộng", "Thiếu tính năng sạc nhanh hơn"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh", "Người dùng cần hiệu suất cao cho công việc", "Người dùng muốn trải nghiệm hệ sinh thái Apple", "Người dùng thường xuyên sử dụng ứng dụng đa phương tiện"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần thiết bị chơi game chuyên nghiệp", "Người dùng muốn tùy chỉnh hệ điều hành", "Người dùng cần lưu trữ lớn với thẻ nhớ"]
+}
+[13-Oct-2025 02:47:55 UTC] === AI RAW RESPONSE START ===
+[13-Oct-2025 02:47:55 UTC] Array
+(
+    [id] => chatcmpl-CQ2tBI2KEMOHi4b7Yu7GrACQZiG3H
+    [object] => chat.completion
+    [created] => 1760323669
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Hiệu năng mạnh mẽ với chip A17", "Màn hình Super Retina XDR sắc nét", "Camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu", "Thời lượng pin lâu", "Hệ điều hành iOS mượt mà và bảo mật cao"],
+    "weaknesses": ["Giá thành cao", "Không hỗ trợ thẻ nhớ mở rộng", "Thiết kế không có nhiều thay đổi so với phiên bản trước", "Khả năng sạc nhanh chưa tốt bằng một số đối thủ", "Không có cổng tai nghe 3.5mm"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh", "Người dùng cần hiệu năng cao cho các ứng dụng nặng", "Người dùng thường xuyên sử dụng các dịch vụ trực tuyến", "Người dùng muốn trải nghiệm hệ sinh thái Apple"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần một thiết bị có khả năng mở rộng bộ nhớ", "Người dùng không thích hệ điều hành iOS", "Người dùng cần một thiết bị có thiết kế độc đáo hơn"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 137
+            [completion_tokens] => 254
+            [total_tokens] => 391
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[13-Oct-2025 02:47:55 UTC] === AI RAW RESPONSE END ===
+[13-Oct-2025 02:47:55 UTC] AI Response raw: {
+    "strengths": ["Hiệu năng mạnh mẽ với chip A17", "Màn hình Super Retina XDR sắc nét", "Camera cải tiến với khả năng chụp ảnh trong điều kiện ánh sáng yếu", "Thời lượng pin lâu", "Hệ điều hành iOS mượt mà và bảo mật cao"],
+    "weaknesses": ["Giá thành cao", "Không hỗ trợ thẻ nhớ mở rộng", "Thiết kế không có nhiều thay đổi so với phiên bản trước", "Khả năng sạc nhanh chưa tốt bằng một số đối thủ", "Không có cổng tai nghe 3.5mm"],
+    "suitable_for": ["Người dùng yêu thích chụp ảnh", "Người dùng cần hiệu năng cao cho các ứng dụng nặng", "Người dùng thường xuyên sử dụng các dịch vụ trực tuyến", "Người dùng muốn trải nghiệm hệ sinh thái Apple"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần một thiết bị có khả năng mở rộng bộ nhớ", "Người dùng không thích hệ điều hành iOS", "Người dùng cần một thiết bị có thiết kế độc đáo hơn"]
+}
+[14-Oct-2025 00:22:12 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\themes\beshop\inc\class-beshop-walker-page.php on line 10
+[14-Oct-2025 00:22:12 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>beshop</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[14-Oct-2025 00:22:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\vidu\wp-includes\class-wp-recovery-mode-email-service.php on line 367
+[14-Oct-2025 00:22:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\vidu\wp-includes\class-wp-recovery-mode-email-service.php on line 368
+[14-Oct-2025 00:22:20 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>wp-mail-smtp</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[14-Oct-2025 00:22:32 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\src\Blocks\BlockTypes\MiniCartContents.php on line 190
+[14-Oct-2025 00:23:10 UTC] Automatic updates starting...
+[14-Oct-2025 00:23:13 UTC]   Automatic plugin updates starting...
+[14-Oct-2025 00:23:13 UTC]   Automatic plugin updates complete.
+[14-Oct-2025 00:23:15 UTC]   Automatic theme updates starting...
+[14-Oct-2025 00:23:15 UTC]   Automatic theme updates complete.
+[14-Oct-2025 00:23:15 UTC] Automatic updates complete.
+[14-Oct-2025 00:27:54 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\themes\beshop\inc\woo-items\customizer-woo.php on line 8
+[14-Oct-2025 00:27:56 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>woocommerce</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[14-Oct-2025 00:28:37 UTC] === AI RAW RESPONSE START ===
+[14-Oct-2025 00:28:37 UTC] Array
+(
+    [id] => chatcmpl-CQNBwywPKBqDkHE22sDG0u9u9XIeq
+    [object] => chat.completion
+    [created] => 1760401712
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Hiệu suất đồ họa mạnh mẽ với RTX 2050", "CPU i5 12h gen 12450hx cho khả năng xử lý tốt", "Thiết kế mỏng nhẹ, dễ dàng di chuyển", "Thời lượng pin tương đối ổn cho công việc văn phòng"],
+    "weaknesses": ["Không phải là card đồ họa cao cấp nhất", "Có thể bị nóng khi chơi game nặng", "RAM có thể hạn chế cho các tác vụ nặng", "Màn hình có thể không đạt độ phân giải cao"],
+    "suitable_for": ["Làm việc văn phòng", "Chơi game ở mức trung bình", "Thiết kế đồ họa nhẹ", "Lập trình"],
+    "not_suitable_for": ["Chơi game nặng với đồ họa cao", "Xử lý video 4K chuyên nghiệp", "Chạy các ứng dụng yêu cầu phần cứng cao", "Thực hiện các tác vụ AI phức tạp"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 154
+            [completion_tokens] => 217
+            [total_tokens] => 371
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[14-Oct-2025 00:28:37 UTC] === AI RAW RESPONSE END ===
+[14-Oct-2025 00:28:37 UTC] AI Response raw: {
+    "strengths": ["Hiệu suất đồ họa mạnh mẽ với RTX 2050", "CPU i5 12h gen 12450hx cho khả năng xử lý tốt", "Thiết kế mỏng nhẹ, dễ dàng di chuyển", "Thời lượng pin tương đối ổn cho công việc văn phòng"],
+    "weaknesses": ["Không phải là card đồ họa cao cấp nhất", "Có thể bị nóng khi chơi game nặng", "RAM có thể hạn chế cho các tác vụ nặng", "Màn hình có thể không đạt độ phân giải cao"],
+    "suitable_for": ["Làm việc văn phòng", "Chơi game ở mức trung bình", "Thiết kế đồ họa nhẹ", "Lập trình"],
+    "not_suitable_for": ["Chơi game nặng với đồ họa cao", "Xử lý video 4K chuyên nghiệp", "Chạy các ứng dụng yêu cầu phần cứng cao", "Thực hiện các tác vụ AI phức tạp"]
+}
+[15-Oct-2025 01:54:07 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\wp-mail-smtp\src\Admin\SetupWizard.php on line 37
+[15-Oct-2025 01:54:43 UTC] PHP Warning:  wp_version_check(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[15-Oct-2025 01:54:43 UTC] PHP Warning:  wp_update_plugins(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[15-Oct-2025 01:54:43 UTC] PHP Warning:  wp_update_themes(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[15-Oct-2025 01:54:44 UTC] PHP Warning:  translations_api(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[15-Oct-2025 01:54:46 UTC] PHP Warning:  get_core_checksums(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[15-Oct-2025 02:06:26 UTC] PHP Warning:  wp_version_check(): An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href="https://wordpress.org/support/forums/">support forums</a>. (WordPress could not establish a secure connection to WordPress.org. Please contact your server administrator.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[16-Oct-2025 05:38:50 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\wpforms-lite\includes\functions\filesystem-media.php on line 43
+[16-Oct-2025 05:38:58 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>wp-mail-smtp</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[16-Oct-2025 05:40:01 UTC] Automatic updates starting...
+[16-Oct-2025 05:40:01 UTC]   Automatic plugin updates starting...
+[16-Oct-2025 05:40:01 UTC]   Automatic plugin updates complete.
+[16-Oct-2025 05:40:01 UTC]   Automatic theme updates starting...
+[16-Oct-2025 05:40:01 UTC]   Automatic theme updates complete.
+[16-Oct-2025 05:40:01 UTC] Automatic updates complete.
+[16-Oct-2025 06:28:27 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-content\plugins\woocommerce\includes\wc-brands-functions.php on line 99
+[16-Oct-2025 06:28:29 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>woocommerce</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\vidu\wp-includes\functions.php on line 6121
+[16-Oct-2025 06:54:35 UTC] === AI RAW RESPONSE START ===
+[16-Oct-2025 06:54:35 UTC] Array
+(
+    [id] => chatcmpl-CRCAa93mXuMt8NC6lFg04TNhY6hzj
+    [object] => chat.completion
+    [created] => 1760597672
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Hiệu suất mạnh mẽ với bộ vi xử lý mới nhất", "Thiết kế mỏng nhẹ, dễ dàng mang theo", "Màn hình sắc nét với độ phân giải cao", "Thời lượng pin lâu", "Hệ thống tản nhiệt hiệu quả"],
+    "weaknesses": ["Giá thành cao", "Khả năng nâng cấp hạn chế", "Không có cổng kết nối đa dạng", "Âm thanh không mạnh mẽ", "Bề mặt dễ bám dấu vân tay"],
+    "suitable_for": ["Làm việc văn phòng", "Học tập trực tuyến", "Chơi game nhẹ", "Xem phim và giải trí"],
+    "not_suitable_for": ["Chơi game nặng", "Thiết kế đồ họa chuyên sâu", "Xử lý video 4K", "Sử dụng phần mềm nặng"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 140
+            [completion_tokens] => 192
+            [total_tokens] => 332
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_51db84afab
+)
+
+[16-Oct-2025 06:54:35 UTC] === AI RAW RESPONSE END ===
+[16-Oct-2025 06:54:35 UTC] AI Response raw: {
+    "strengths": ["Hiệu suất mạnh mẽ với bộ vi xử lý mới nhất", "Thiết kế mỏng nhẹ, dễ dàng mang theo", "Màn hình sắc nét với độ phân giải cao", "Thời lượng pin lâu", "Hệ thống tản nhiệt hiệu quả"],
+    "weaknesses": ["Giá thành cao", "Khả năng nâng cấp hạn chế", "Không có cổng kết nối đa dạng", "Âm thanh không mạnh mẽ", "Bề mặt dễ bám dấu vân tay"],
+    "suitable_for": ["Làm việc văn phòng", "Học tập trực tuyến", "Chơi game nhẹ", "Xem phim và giải trí"],
+    "not_suitable_for": ["Chơi game nặng", "Thiết kế đồ họa chuyên sâu", "Xử lý video 4K", "Sử dụng phần mềm nặng"]
+}
+[16-Oct-2025 07:05:50 UTC] === AI RAW RESPONSE START ===
+[16-Oct-2025 07:05:50 UTC] Array
+(
+    [id] => chatcmpl-CRCLPyEhWlqspfZyRlplECbkakle3
+    [object] => chat.completion
+    [created] => 1760598343
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Màn hình AMOLED chất lượng cao với độ phân giải 4K", "Camera chính 200MP chụp ảnh sắc nét", "Hiệu năng mạnh mẽ với vi xử lý hàng đầu", "Thời lượng pin dài với sạc nhanh", "Hỗ trợ 5G và Wi-Fi 6E"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn, khó cầm nắm bằng một tay", "Không có jack cắm tai nghe 3.5mm", "Nặng hơn so với một số đối thủ cùng phân khúc", "Phần mềm có thể gây khó khăn cho người dùng mới"],
+    "suitable_for": ["Chụp ảnh chuyên nghiệp", "Chơi game đồ họa cao", "Xem phim và nội dung đa phương tiện", "Sử dụng cho công việc văn phòng và đa nhiệm"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần một thiết bị nhỏ gọn", "Người dùng không thích giao diện One UI", "Người dùng chỉ cần các tính năng cơ bản"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 137
+            [completion_tokens] => 245
+            [total_tokens] => 382
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[16-Oct-2025 07:05:50 UTC] === AI RAW RESPONSE END ===
+[16-Oct-2025 07:05:50 UTC] AI Response raw: {
+    "strengths": ["Màn hình AMOLED chất lượng cao với độ phân giải 4K", "Camera chính 200MP chụp ảnh sắc nét", "Hiệu năng mạnh mẽ với vi xử lý hàng đầu", "Thời lượng pin dài với sạc nhanh", "Hỗ trợ 5G và Wi-Fi 6E"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn, khó cầm nắm bằng một tay", "Không có jack cắm tai nghe 3.5mm", "Nặng hơn so với một số đối thủ cùng phân khúc", "Phần mềm có thể gây khó khăn cho người dùng mới"],
+    "suitable_for": ["Chụp ảnh chuyên nghiệp", "Chơi game đồ họa cao", "Xem phim và nội dung đa phương tiện", "Sử dụng cho công việc văn phòng và đa nhiệm"],
+    "not_suitable_for": ["Người dùng có ngân sách hạn chế", "Người dùng cần một thiết bị nhỏ gọn", "Người dùng không thích giao diện One UI", "Người dùng chỉ cần các tính năng cơ bản"]
+}
+[16-Oct-2025 07:06:02 UTC] === AI RAW RESPONSE START ===
+[16-Oct-2025 07:06:02 UTC] Array
+(
+    [id] => chatcmpl-CRCLdbkDsZrs6MkFxrWPZVSXQfGV3
+    [object] => chat.completion
+    [created] => 1760598357
+    [model] => gpt-4o-mini-2024-07-18
+    [choices] => Array
+        (
+            [0] => Array
+                (
+                    [index] => 0
+                    [message] => Array
+                        (
+                            [role] => assistant
+                            [content] => {
+    "strengths": ["Màn hình AMOLED chất lượng cao với độ phân giải 4K", "Camera chính với độ phân giải cao và khả năng chụp ảnh trong điều kiện ánh sáng yếu tốt", "Hiệu suất mạnh mẽ với vi xử lý mới nhất", "Thời lượng pin dài và hỗ trợ sạc nhanh", "Khả năng chống nước và bụi đạt tiêu chuẩn IP68"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn có thể không phù hợp với người dùng thích thiết bị nhỏ gọn", "Không có jack cắm tai nghe 3.5mm", "Phần mềm có thể đi kèm với nhiều ứng dụng không cần thiết", "Khả năng sửa chữa khó khăn và chi phí thay thế linh kiện cao"],
+    "suitable_for": ["Chụp ảnh chuyên nghiệp", "Chơi game đồ họa cao", "Xem phim và nội dung đa phương tiện", "Sử dụng cho công việc văn phòng và đa nhiệm"],
+    "not_suitable_for": ["Người dùng cần một thiết bị giá rẻ", "Người dùng thích thiết bị nhỏ gọn", "Người dùng không cần tính năng cao cấp", "Người dùng chỉ cần một chiếc điện thoại cơ bản"]
+}
+                            [refusal] => 
+                            [annotations] => Array
+                                (
+                                )
+
+                        )
+
+                    [logprobs] => 
+                    [finish_reason] => stop
+                )
+
+        )
+
+    [usage] => Array
+        (
+            [prompt_tokens] => 138
+            [completion_tokens] => 270
+            [total_tokens] => 408
+            [prompt_tokens_details] => Array
+                (
+                    [cached_tokens] => 0
+                    [audio_tokens] => 0
+                )
+
+            [completion_tokens_details] => Array
+                (
+                    [reasoning_tokens] => 0
+                    [audio_tokens] => 0
+                    [accepted_prediction_tokens] => 0
+                    [rejected_prediction_tokens] => 0
+                )
+
+        )
+
+    [service_tier] => default
+    [system_fingerprint] => fp_560af6e559
+)
+
+[16-Oct-2025 07:06:02 UTC] === AI RAW RESPONSE END ===
+[16-Oct-2025 07:06:02 UTC] AI Response raw: {
+    "strengths": ["Màn hình AMOLED chất lượng cao với độ phân giải 4K", "Camera chính với độ phân giải cao và khả năng chụp ảnh trong điều kiện ánh sáng yếu tốt", "Hiệu suất mạnh mẽ với vi xử lý mới nhất", "Thời lượng pin dài và hỗ trợ sạc nhanh", "Khả năng chống nước và bụi đạt tiêu chuẩn IP68"],
+    "weaknesses": ["Giá thành cao", "Kích thước lớn có thể không phù hợp với người dùng thích thiết bị nhỏ gọn", "Không có jack cắm tai nghe 3.5mm", "Phần mềm có thể đi kèm với nhiều ứng dụng không cần thiết", "Khả năng sửa chữa khó khăn và chi phí thay thế linh kiện cao"],
+    "suitable_for": ["Chụp ảnh chuyên nghiệp", "Chơi game đồ họa cao", "Xem phim và nội dung đa phương tiện", "Sử dụng cho công việc văn phòng và đa nhiệm"],
+    "not_suitable_for": ["Người dùng cần một thiết bị giá rẻ", "Người dùng thích thiết bị nhỏ gọn", "Người dùng không cần tính năng cao cấp", "Người dùng chỉ cần một chiếc điện thoại cơ bản"]
+}
+[16-Oct-2025 07:21:19 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\vidu\wp-includes\Requests\src\Iri.php on line 72
